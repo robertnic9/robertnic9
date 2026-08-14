@@ -1,16 +1,19 @@
-## Hi there 👋
+## 👋 ¡Hola!
 
-<!--
-**robertnic9/robertnic9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy **Robert Nicuta**, fundador y desarrollador full-stack.
 
-Here are some ideas to get you started:
+Actualmente construyo **Savia IA**, una plataforma de conocimiento para empresas basada en RAG: búsqueda semántica sobre la documentación interna de cada organización, hecha con **Python/FastAPI**, **Next.js** y **Qdrant**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Me mueve la IA aplicada de verdad: RAG, embeddings, LLMs y, sobre todo, convertirlos en producto que la gente use.
+
+🌐 Mi web: [robertnicuta.com](https://robertnicuta.com/)  
+💼 Conecta conmigo en [LinkedIn](https://www.linkedin.com/in/robert-nicuta) y [X](https://x.com/robertnicuta_)  
+✉️ Escríbeme: contacto@robertnicuta.com
+
+**Más sobre mí:**
+
+- 🏝️ Desde Formentera, España.
+- 🧩 Autodidacta: aprendo construyendo.
+- 🛠️ Stack habitual: Python · FastAPI · Next.js · Tailwind · PHP · Qdrant
+
+![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=robertnic9&show_icons=true&hide_border=true)
